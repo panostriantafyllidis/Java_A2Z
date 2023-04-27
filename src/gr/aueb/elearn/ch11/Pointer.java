@@ -1,12 +1,12 @@
 package gr.aueb.elearn.ch11;
 
-public class Point {
+public class Pointer {
     private int x;
     private int y;
 
-    public Point(){}
+    public Pointer(){}
 
-    public Point(int x, int y) {
+    public Pointer(int x, int y) {
         this.x = x;
         this.y = y;
     }

@@ -1,6 +1,6 @@
 package gr.aueb.elearn.ch12;
 
-public class PointDemo {
+public class PointDriver {
     public static void main(String[] args) {
         Point p1 = new Point();
         Point2D p2 = new Point2D(1, 5);
