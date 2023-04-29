@@ -1,4 +1,4 @@
-package gr.aueb.elearn.ch12;
+package gr.aueb.elearn.ch11;
 
 public class PointDriver {
     public static void main(String[] args) {

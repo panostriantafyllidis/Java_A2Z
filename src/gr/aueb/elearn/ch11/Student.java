@@ -1,52 +1,32 @@
 package gr.aueb.elearn.ch11;
 
-/**
- * POJO (Plain Old Java Object) for class 'Student'
- */
-public class Student {
-    //Fields
-    private int id;
-    private String firstName;
-    private String lastName;
+import gr.aueb.elearn.ch11.GenericEntity;
 
-//  ====>> !!! <<=====
-    /*
-    To make the below process faster, we write the "public Student() {}
+public class Student extends GenericEntity {
+private String yearOfStudies;
+    public Student(){
 
-    Then we  right-click -> Generate -> 1. Constructors -> 2. Setters & Getters
-    -> And we are done, IntelliJ does it automatically using the Fields.
-     */
-
-    //Methods AKA Constructors & Setters/Getters
-   public Student() {}
-
-    public Student(int id, String firstName, String lastName) {
-        this.id = id;
-        this.firstName = firstName;
-        this.lastName = lastName;
     }
 
-    public int getId() {
-        return id;
+    public Student(long id, String firstName, String lastName, String yearOfStudies) {
+        super(id, firstName, lastName);
+        this.yearOfStudies = yearOfStudies;
     }
 
-    public void setId(int id) {
-        this.id = id;
+    public String getYearOfStudies() {
+        return yearOfStudies;
     }
 
-    public String getFirstName() {
-        return firstName;
+    public void setYearOfStudies(String yearOfStudies) {
+        this.yearOfStudies = yearOfStudies;
     }
 
-    public void setFirstName(String firstName) {
-        this.firstName = firstName;
+    @Override
+    public String toString() {
+        return super.toString() + yearOfStudies;
     }
 
-    public String getLastName() {
-        return lastName;
-    }
-
-    public void setLastName(String lastName) {
-        this.lastName = lastName;
+    public void A(){
+        System.out.println("A");
     }
 }

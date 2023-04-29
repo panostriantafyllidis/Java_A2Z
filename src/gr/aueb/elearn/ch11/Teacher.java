@@ -1,4 +1,4 @@
-package gr.aueb.elearn.ch12;
+package gr.aueb.elearn.ch11;
 
 public class Teacher extends GenericEntity {
     private String title;
@@ -21,8 +21,7 @@ public class Teacher extends GenericEntity {
     }
 
     @Override
-    public void print() {
-        super.print();
-        System.out.print(title);
+    public String toString() {
+        return super.toString() + title;
     }
 }

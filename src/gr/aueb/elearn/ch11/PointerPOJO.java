@@ -1,12 +1,12 @@
 package gr.aueb.elearn.ch11;
 
-public class Pointer {
+public class PointerPOJO {
     private int x;
     private int y;
 
-    public Pointer(){}
+    public PointerPOJO(){}
 
-    public Pointer(int x, int y) {
+    public PointerPOJO(int x, int y) {
         this.x = x;
         this.y = y;
     }

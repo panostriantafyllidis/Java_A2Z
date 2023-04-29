@@ -5,9 +5,9 @@ public class StudentDriver {
 
     public static void main(String[] args) {
         //Default Constructor
-        Student alice = new Student();
+        StudentPOJO alice = new StudentPOJO();
         //Overloaded Constructor
-        Student bob = new Student(2, "Bob","Burgers");
+        StudentPOJO bob = new StudentPOJO(2, "Bob","Burgers");
 
 
         alice.setId(1);

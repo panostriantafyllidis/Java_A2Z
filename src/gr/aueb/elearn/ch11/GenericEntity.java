@@ -1,4 +1,4 @@
-package gr.aueb.elearn.ch12;
+package gr.aueb.elearn.ch11;
 
 public class GenericEntity {
     public long id;
@@ -39,8 +39,8 @@ public class GenericEntity {
         this.lastName = lastName;
     }
 
-    public void print(){
-        System.out.print(id+"\t"+firstName+"\t"+lastName+"\t");
+    @Override
+    public String toString() {
+        return id + "/t" + firstName + "/t" + lastName + "/t";
     }
-
 }
