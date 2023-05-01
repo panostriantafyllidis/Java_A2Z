@@ -23,6 +23,7 @@ public class Theater implements ITheater {
             for (int j = 0; j < seatsPerRow; j++) {
 
                 Seat seat = new Seat(String.format("%c%02d", (char) (i + ALPHA), j + 1));
+                seats[i][j]=seat;
             }
         }
     }
@@ -45,7 +46,7 @@ public class Theater implements ITheater {
     public boolean reserveSeat(String seatNumber) throws IsReservedException {
         int row, column;
         if ((seatNumber != null) && (seatNumber.matches("[A-Z]{1}\\d{2}"))) {
-            row = seatNumber.charAt(0);
+            row = seatNumber.charAt(0) - 'A';
             column = Integer.parseInt(seatNumber.substring(1));
         } else {
             System.out.println("Wrong seat number");
@@ -66,7 +67,7 @@ public class Theater implements ITheater {
     public boolean cancelReservation(String seatNumber) throws IsNotReservedException {
         int row, column;
         if ((seatNumber != null) && (seatNumber.matches("[A-Z]{1}\\d{2}"))) {
-            row = seatNumber.charAt(0);
+            row = seatNumber.charAt(0) - 'A';
             column = Integer.parseInt(seatNumber.substring(1));
         } else {
             System.out.println("Wrong seat number");
@@ -84,10 +85,11 @@ public class Theater implements ITheater {
     @Override
     public void printSeats() {
         System.out.println(this.getTheaterName().toUpperCase());
+
         for (Seat[] row : seats) {
             for (Seat column : row) {
                 System.out.printf("%s%s", column.getSeatNumber(),
-                        (column.isReserved() ? "-R" : "-NR"));
+                        (column.isReserved() ? "-R  " : "-NR "));
             }
             System.out.println();
         }
