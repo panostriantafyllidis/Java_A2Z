@@ -1,6 +1,4 @@
-package gr.aueb.elearn.ch12;
-
-import javax.swing.*;
+package gr.aueb.elearn.ch12.Theater;
 
 public class Theater implements ITheater {
 

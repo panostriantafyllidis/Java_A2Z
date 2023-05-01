@@ -1,4 +1,4 @@
-package gr.aueb.elearn.ch12;
+package gr.aueb.elearn.ch12.Theater;
 
 
 // Methods inside an interface are Public and Abstract
