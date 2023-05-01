@@ -1,4 +1,4 @@
-package gr.aueb.elearn.ch11;
+package gr.aueb.elearn.ch11.GenericEntity;
 
 public class GenericEntity {
     public long id;

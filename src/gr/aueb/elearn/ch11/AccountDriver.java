@@ -5,7 +5,7 @@ package gr.aueb.elearn.ch11;
 public class AccountDriver {
 
     public static void main(String[] args) {
-        Account alice= new Account();
+        AccountPOJO alice= new AccountPOJO();
         alice.setFirstName("Alice");
         alice.setLastName("Wonderland");
         alice.setBalance(100);

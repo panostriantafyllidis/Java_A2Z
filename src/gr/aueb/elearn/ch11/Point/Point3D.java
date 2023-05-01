@@ -1,4 +1,4 @@
-package gr.aueb.elearn.ch11;
+package gr.aueb.elearn.ch11.Point;
 
 public class Point3D extends Point2D {
     protected int z;

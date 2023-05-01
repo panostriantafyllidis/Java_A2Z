@@ -1,6 +1,6 @@
 package gr.aueb.elearn.ch11;
 
-public class Account {
+public class AccountPOJO {
 
     //Fields
     private String firstName;
@@ -11,10 +11,10 @@ public class Account {
 
 
     //Default Constructor
-    public Account(){}
+    public AccountPOJO(){}
 
     //Overloaded Constructor
-    public Account(String firstName, String lastName, String iban, String idCard, double balance) {
+    public AccountPOJO(String firstName, String lastName, String iban, String idCard, double balance) {
         this.firstName = firstName;
         this.lastName = lastName;
         this.iban = iban;

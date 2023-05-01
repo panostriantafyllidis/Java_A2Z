@@ -1,6 +1,4 @@
-package gr.aueb.elearn.ch11;
-
-import gr.aueb.elearn.ch11.GenericEntity;
+package gr.aueb.elearn.ch11.GenericEntity;
 
 public class Student extends GenericEntity {
 private String yearOfStudies;

@@ -1,4 +1,4 @@
-package gr.aueb.elearn.ch11;
+package gr.aueb.elearn.ch11.Point;
 
 /**
  * Defines a point x.
