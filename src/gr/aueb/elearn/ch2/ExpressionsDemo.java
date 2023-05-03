@@ -1,6 +1,6 @@
 package gr.aueb.elearn.ch2;
 
-public class ExpressionsDemon {
+public class ExpressionsDemo {
 
     public static void main(String[] args) {
 

@@ -1,7 +1,8 @@
-package gr.aueb.elearn.ch13;
+package gr.aueb.elearn.ch13.ArrayListTraverse;
+
+import gr.aueb.elearn.ch13.ArrayListTraverse.Contact;
 
 import java.util.ArrayList;
-import java.util.Iterator;
 import java.util.List;
 
 public class Traverse {

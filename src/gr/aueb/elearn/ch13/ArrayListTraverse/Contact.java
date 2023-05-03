@@ -1,4 +1,4 @@
-package gr.aueb.elearn.ch13;
+package gr.aueb.elearn.ch13.ArrayListTraverse;
 
 public class Contact {
 
