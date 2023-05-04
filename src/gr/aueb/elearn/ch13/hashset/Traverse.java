@@ -1,6 +1,5 @@
 package gr.aueb.elearn.ch13.hashset;
 
-import java.util.HashSet;
 import java.util.Set;
 import java.util.TreeSet;
 
