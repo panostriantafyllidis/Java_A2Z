@@ -1,4 +1,4 @@
-package gr.aueb.elearn.ch13.Compare;
+package gr.aueb.elearn.ch13.ComparatorStreams;
 
 import java.util.*;
 import java.util.stream.Collectors;

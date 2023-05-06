@@ -1,4 +1,4 @@
-package gr.aueb.elearn.ch13.Hashset;
+package gr.aueb.elearn.ch13.SetsComparable;
 
 import java.util.Set;
 import java.util.TreeSet;

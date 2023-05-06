@@ -1,4 +1,4 @@
-package gr.aueb.elearn.ch13.Compare;
+package gr.aueb.elearn.ch13.ComparatorStreams;
 
 public class Product implements Comparable<Product> {
     private String description;
