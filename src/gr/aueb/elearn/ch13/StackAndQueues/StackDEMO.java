@@ -8,11 +8,14 @@ public class StackDEMO {
         Deque<Contact> stack = new LinkedList<>();
         int head=1;
 
+        //stack.push
         do{
             stack.push(new Contact(String.format("%s", head++)));
         }while(head !=10);
 
         head = 1;
+
+        //stack.pop
         do{
             Contact contact =stack.pop();
             System.out.println(contact);
