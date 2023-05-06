@@ -1,4 +1,4 @@
-package gr.aueb.elearn.ch13.hashset;
+package gr.aueb.elearn.ch13.Hashset;
 
 import java.util.Objects;
 
