@@ -1,8 +1,8 @@
-package gr.aueb.elearn.ch13.HashMaps;
+package gr.aueb.elearn.ch13;
 
 import java.util.*;
 
-public class MapDemo {
+public class HashMapsDemo {
     public static void main(String[] args) {
 
         //HashMap - Ranks randomly
